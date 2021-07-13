@@ -11,7 +11,7 @@ Welcome to the Titalyver2 wiki!
 
 ## 起動方法
 1. foobar2000かMusicBeeに付属のプラグインをインストールする。
-1. exeを起動する。
+1. Titalyver2を起動する。
 1. 音楽プレイヤーからの再生情報に基づいて歌詞を探して、見つかれば表示します。
 
 
