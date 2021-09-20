@@ -60,7 +60,6 @@ Welcome to the Titalyver2 wiki!
 
 #### Lyrics Search List
 一行ずつ上から順に歌詞を探索します。
-現在は歌詞が見つかっても、すべての行を走査しようとします。
 * file:　ローカルファイルのパスを指定して、UTF8のテキストファイルとして読み込みます。
 * string:　以下の文字列をそのまま表示します。音楽プレイヤーから送られるlyricsタグ等を表示するのに用います。
 * plugin:　pluginフォルダにある指定したDLLファイルを呼び出します。
@@ -69,6 +68,10 @@ Welcome to the Titalyver2 wiki!
 
 #### Ignore Karaoke Tags
 カラオケタグがあっても無視して行頭同期として読み込みます。
+#### Plugin Timeout (sec)
+プラグイン探索のタイムアウト時間の設定。この時間を超えると結果無しとして無視して進めます。
+#### Timeout Report
+タイムアウトしたプラグイン探索のリストを表示します。
 
 ### Unsync
 非同期表示の設定。Displayとほぼ一緒です。
